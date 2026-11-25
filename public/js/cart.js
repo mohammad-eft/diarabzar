@@ -196,6 +196,9 @@ function setCount(btn) {
                         item.remove()
                     }
                 })
+                // if(localProducts.length == 0){
+                //     location.assign(url)
+                // }
             }
             let initialHtml = `
                 <button onclick="addToCart(this)" class="w-full px-4 h-full bg-(--light-green-btn) flex gap-2 justify-center items-center rounded-xl cursor-pointer transition-all duration-300 hover:bg-(--green-btn) group">
